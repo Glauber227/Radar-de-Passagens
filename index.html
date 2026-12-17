@@ -15,14 +15,6 @@
 
   <br><br>
 
-  <!-- Resumo da rota vindo direto de metricas_rotas -->
-  <div id="painelMetricas" style="display: none; background: #f4f4f4; padding: 10px; border-radius: 5px; max-width: 650px;">
-    <strong>Status da Rota: <span id="statusRota"></span></strong>
-    <p id="detalhesMetricas" style="margin: 5px 0 0 0; font-size: 14px;"></p>
-  </div>
-
-  <br>
-
   <label for="selectVoo">2. Voos e Preços disponíveis:</label>
   <select id="selectVoo" disabled>
     <option value="">Selecione uma rota primeiro</option>
@@ -31,12 +23,8 @@
   <script>
     const selectRota = document.getElementById('selectRota');
     const selectVoo = document.getElementById('selectVoo');
-    const painelMetricas = document.getElementById('painelMetricas');
-    const statusRota = document.getElementById('statusRota');
-    const detalhesMetricas = document.getElementById('detalhesMetricas');
     let dadosGlobais = [];
 
-    // Garante que a data apareça sem horário mesmo se vier com hora
     function limparData(dataStr) {
       if (!dataStr) return '';
       const soData = String(dataStr).split(' ')[0].split('T')[0];
@@ -46,7 +34,7 @@
 
     async function iniciar() {
       try {
-        const res = await fetch('./voos_precos.json');
+        const res = await fetch('./voos_precos.json', { cache: 'no-store' });
         dadosGlobais = await res.json();
         const rotasUnicas = [...new Set(dadosGlobais.map(item => `${item.origem} -> ${item.destino}`))];
 
@@ -66,7 +54,6 @@
 
       if (!rotaEscolhida) {
         selectVoo.disabled = true;
-        painelMetricas.style.display = 'none';
         return;
       }
 
@@ -74,24 +61,12 @@
         item => `${item.origem} -> ${item.destino}` === rotaEscolhida
       );
 
-      // Pega as colunas do metricas_rotas já unidas no JSON
-      const ref = voosFiltrados[0];
-      statusRota.textContent = ref.tendencia || '-';
-      detalhesMetricas.innerHTML = `
-        Menor: <b>R$ ${Number(ref.menor_preco).toFixed(2)}</b> | 
-        Média: <b>R$ ${Number(ref.media_preco).toFixed(2)}</b> | 
-        Mediana: <b>R$ ${Number(ref.mediana_preco).toFixed(2)}</b> | 
-        Maior: <b>R$ ${Number(ref.maior_preco).toFixed(2)}</b>
-      `;
-      painelMetricas.style.display = 'block';
-
-      // Preenche o select de passagens incluindo a tendência
       voosFiltrados.forEach(v => {
         const dataLimpa = limparData(v.data);
         const vooInfo = v.numero_voo ? ` (${v.numero_voo})` : '';
-        const tagTendencia = v.tendencia ? ` | ${v.tendencia}` : '';
+        const statusPreco = v.tendencia ? ` | ${v.tendencia}` : '';
 
-        const texto = `${v.companhia}${vooInfo} | Data: ${dataLimpa} | R$ ${Number(v.preco).toFixed(2)}${tagTendencia}`;
+        const texto = `${v.companhia}${vooInfo} | Data: ${dataLimpa} | R$ ${Number(v.preco).toFixed(2)}${statusPreco}`;
         selectVoo.add(new Option(texto, v.voo_id));
       });
 
@@ -103,3 +78,4 @@
 
 </body>
 </html>
+
