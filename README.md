@@ -6,7 +6,7 @@ Viajantes, consumidores ou analistas que desejam acompanhar a variação de pre�
 ## Fluxo de Dados:
 precos-ficticios.csv → radar.ipynb (Python / Pandas) → voos_precos.json → index.html (HTML / JS)
 ## • Estrutura dos Arquivos:
-	• precos-ficticios.csv: Base de dados bruta com rotas, companhias, datas e valores.
+	• precos-ficticios.csv: Base de dados bruta com data, origem,	destino,	companhia, numero do voo e preco.
 	• radar.ipynb: Script de limpeza, cálculo das métricas de tendência e exportação para JSON.
 	• voos_precos.json: Arquivo intermediário tratado, pronto para consumo pela interface web.
 	• index.html: Interface leve de consulta para o usuário final.
