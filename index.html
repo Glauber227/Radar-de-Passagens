@@ -1,10 +1,69 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<title>Radar PassHub</title>
+  <meta charset="UTF-8">
+  <title>Radar PassHub</title>
 </head>
 <body>
-    <h1>Radar de Preços</h1>
+
+  <h1>Radar de Preços</h1>
+
+  <label for="selectRota">1. Escolha a Rota:</label>
+  <select id="selectRota">
+    <option value="">Carregando rotas...</option>
+  </select>
+
+  <br><br>
+
+  <label for="selectVoo">2. Voos e Preços disponíveis:</label>
+  <select id="selectVoo" disabled>
+    <option value="">Selecione uma rota primeiro</option>
+  </select>
+
+  <script>
+    const selectRota = document.getElementById('selectRota');
+    const selectVoo = document.getElementById('selectVoo');
+    let dadosGlobais = [];
+
+    async function iniciar() {
+      try {
+        const res = await fetch('./voos_precos.json');
+        dadosGlobais = await res.json();
+        const rotasUnicas = [...new Set(dadosGlobais.map(item => `${item.origem} -> ${item.destino}`))];
+
+        selectRota.innerHTML = '<option value="">Selecione a rota</option>';
+        rotasUnicas.forEach(rota => {
+          selectRota.add(new Option(rota, rota));
+        });
+      } catch (erro) {
+        console.error('Erro ao carregar o JSON:', erro);
+        selectRota.innerHTML = '<option value="">Erro ao carregar rotas</option>';
+      }
+    }
+    selectRota.addEventListener('change', (e) => {
+      const rotaEscolhida = e.target.value;
+      selectVoo.innerHTML = '<option value="">Selecione o voo</option>';
+
+      if (!rotaEscolhida) {
+        selectVoo.disabled = true;
+        return;
+      }
+
+      const voosFiltrados = dadosGlobais.filter(
+        item => `${item.origem} -> ${item.destino}` === rotaEscolhida
+      );
+
+      voosFiltrados.forEach(v => {
+        const texto = `${v.companhia} (${v.numero_voo}) 
+        | Data: ${v.data} | R$ ${Number(v.preco).toFixed(2)}`;
+        selectVoo.add(new Option(texto, v.voo_id));
+      });
+
+      selectVoo.disabled = false;
+    });
+
+    iniciar();
+  </script>
+
 </body>
 </html>

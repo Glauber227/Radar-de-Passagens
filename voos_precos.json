@@ -1,0 +1,9074 @@
+[
+  {
+    "voo_id":1,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7391",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":643.07
+  },
+  {
+    "voo_id":2,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9527",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":686.83
+  },
+  {
+    "voo_id":3,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2214",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":672.32
+  },
+  {
+    "voo_id":4,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2468",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":649.96
+  },
+  {
+    "voo_id":5,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5452",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":637.78
+  },
+  {
+    "voo_id":6,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4896",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":643.17
+  },
+  {
+    "voo_id":7,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9157",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":616.54
+  },
+  {
+    "voo_id":8,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2677",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":855.26
+  },
+  {
+    "voo_id":9,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3557",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":722.39
+  },
+  {
+    "voo_id":10,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9494",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":826.08
+  },
+  {
+    "voo_id":11,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1651",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":710.17
+  },
+  {
+    "voo_id":12,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4385",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":858.14
+  },
+  {
+    "voo_id":13,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9486",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":650.13
+  },
+  {
+    "voo_id":14,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5817",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":721.25
+  },
+  {
+    "voo_id":15,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7874",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":728.69
+  },
+  {
+    "voo_id":16,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6656",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":615.69
+  },
+  {
+    "voo_id":17,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6167",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":682.06
+  },
+  {
+    "voo_id":18,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1354",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":659.16
+  },
+  {
+    "voo_id":19,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3483",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":607.2
+  },
+  {
+    "voo_id":20,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3841",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":615.86
+  },
+  {
+    "voo_id":21,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2713",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":732.31
+  },
+  {
+    "voo_id":22,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3547",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":700.28
+  },
+  {
+    "voo_id":23,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8566",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":719.18
+  },
+  {
+    "voo_id":24,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2321",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":574.16
+  },
+  {
+    "voo_id":25,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7804",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":668.14
+  },
+  {
+    "voo_id":26,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8509",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":752.43
+  },
+  {
+    "voo_id":27,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8277",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":706.0
+  },
+  {
+    "voo_id":28,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5275",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":761.69
+  },
+  {
+    "voo_id":29,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6887",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":777.83
+  },
+  {
+    "voo_id":30,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8335",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":707.36
+  },
+  {
+    "voo_id":31,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4556",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":817.38
+  },
+  {
+    "voo_id":32,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7949",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":708.26
+  },
+  {
+    "voo_id":33,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4071",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":773.47
+  },
+  {
+    "voo_id":34,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2517",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":732.2
+  },
+  {
+    "voo_id":35,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1591",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":653.29
+  },
+  {
+    "voo_id":36,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2894",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":659.78
+  },
+  {
+    "voo_id":37,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5135",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":668.52
+  },
+  {
+    "voo_id":38,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6556",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":675.54
+  },
+  {
+    "voo_id":39,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6396",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":759.3
+  },
+  {
+    "voo_id":40,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3096",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":665.78
+  },
+  {
+    "voo_id":41,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6523",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":721.73
+  },
+  {
+    "voo_id":42,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3599",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":689.36
+  },
+  {
+    "voo_id":43,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5644",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":607.83
+  },
+  {
+    "voo_id":44,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2920",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":668.6
+  },
+  {
+    "voo_id":45,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8346",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":867.25
+  },
+  {
+    "voo_id":46,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3406",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":732.52
+  },
+  {
+    "voo_id":47,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6195",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":734.24
+  },
+  {
+    "voo_id":48,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3983",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":720.42
+  },
+  {
+    "voo_id":49,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6382",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":755.59
+  },
+  {
+    "voo_id":50,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7643",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":790.19
+  },
+  {
+    "voo_id":51,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6328",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":738.36
+  },
+  {
+    "voo_id":52,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8241",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":749.79
+  },
+  {
+    "voo_id":53,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8076",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":778.26
+  },
+  {
+    "voo_id":54,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9095",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":670.52
+  },
+  {
+    "voo_id":55,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6189",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":757.23
+  },
+  {
+    "voo_id":56,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8499",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":655.01
+  },
+  {
+    "voo_id":57,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9538",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":673.23
+  },
+  {
+    "voo_id":58,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9206",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":721.28
+  },
+  {
+    "voo_id":59,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3197",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":630.57
+  },
+  {
+    "voo_id":60,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3986",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":798.26
+  },
+  {
+    "voo_id":61,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4543",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":749.12
+  },
+  {
+    "voo_id":62,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8228",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":753.74
+  },
+  {
+    "voo_id":63,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8100",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":742.3
+  },
+  {
+    "voo_id":64,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5546",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":589.7
+  },
+  {
+    "voo_id":65,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4423",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":773.14
+  },
+  {
+    "voo_id":66,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6454",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":784.2
+  },
+  {
+    "voo_id":67,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9215",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":732.11
+  },
+  {
+    "voo_id":68,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1624",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":622.95
+  },
+  {
+    "voo_id":69,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6329",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":661.31
+  },
+  {
+    "voo_id":70,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3553",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":691.76
+  },
+  {
+    "voo_id":71,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3210",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":690.63
+  },
+  {
+    "voo_id":72,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8095",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":692.95
+  },
+  {
+    "voo_id":73,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3449",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":729.54
+  },
+  {
+    "voo_id":74,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3453",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":623.01
+  },
+  {
+    "voo_id":75,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1933",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":816.37
+  },
+  {
+    "voo_id":76,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8214",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":671.35
+  },
+  {
+    "voo_id":77,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6225",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":722.13
+  },
+  {
+    "voo_id":78,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2412",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":899.82
+  },
+  {
+    "voo_id":79,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3041",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":669.83
+  },
+  {
+    "voo_id":80,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1900",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":793.12
+  },
+  {
+    "voo_id":81,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4771",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":801.17
+  },
+  {
+    "voo_id":82,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8414",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":784.8
+  },
+  {
+    "voo_id":83,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4787",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":813.51
+  },
+  {
+    "voo_id":84,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7565",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":868.27
+  },
+  {
+    "voo_id":85,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5863",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":854.57
+  },
+  {
+    "voo_id":86,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1568",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":787.03
+  },
+  {
+    "voo_id":87,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8835",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":596.02
+  },
+  {
+    "voo_id":88,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4333",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":747.71
+  },
+  {
+    "voo_id":89,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3945",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":825.94
+  },
+  {
+    "voo_id":90,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3894",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":610.09
+  },
+  {
+    "voo_id":91,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1572",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":665.56
+  },
+  {
+    "voo_id":92,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9980",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":826.27
+  },
+  {
+    "voo_id":93,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9276",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":651.53
+  },
+  {
+    "voo_id":94,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3802",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":761.59
+  },
+  {
+    "voo_id":95,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3562",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":776.03
+  },
+  {
+    "voo_id":96,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7871",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":619.19
+  },
+  {
+    "voo_id":97,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1911",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":703.79
+  },
+  {
+    "voo_id":98,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9244",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":889.83
+  },
+  {
+    "voo_id":99,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2236",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":674.86
+  },
+  {
+    "voo_id":100,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3455",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":784.22
+  },
+  {
+    "voo_id":101,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4252",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":895.31
+  },
+  {
+    "voo_id":102,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7590",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":799.19
+  },
+  {
+    "voo_id":103,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7656",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":771.29
+  },
+  {
+    "voo_id":104,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7472",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":906.33
+  },
+  {
+    "voo_id":105,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5824",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":718.47
+  },
+  {
+    "voo_id":106,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4405",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":831.77
+  },
+  {
+    "voo_id":107,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3462",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":791.85
+  },
+  {
+    "voo_id":108,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4494",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":698.79
+  },
+  {
+    "voo_id":109,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6255",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":677.57
+  },
+  {
+    "voo_id":110,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7441",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":740.35
+  },
+  {
+    "voo_id":111,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2820",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":709.43
+  },
+  {
+    "voo_id":112,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5429",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":755.03
+  },
+  {
+    "voo_id":113,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1301",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":703.8
+  },
+  {
+    "voo_id":114,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8693",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":623.4
+  },
+  {
+    "voo_id":115,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8815",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":695.75
+  },
+  {
+    "voo_id":116,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6158",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":614.8
+  },
+  {
+    "voo_id":117,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6971",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":826.26
+  },
+  {
+    "voo_id":118,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7546",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":768.17
+  },
+  {
+    "voo_id":119,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3862",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":946.79
+  },
+  {
+    "voo_id":120,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2475",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":782.9
+  },
+  {
+    "voo_id":121,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3605",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":883.05
+  },
+  {
+    "voo_id":122,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9442",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":781.62
+  },
+  {
+    "voo_id":123,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3010",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":743.1
+  },
+  {
+    "voo_id":124,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7158",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":788.06
+  },
+  {
+    "voo_id":125,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2011",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":655.69
+  },
+  {
+    "voo_id":126,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6091",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":665.8
+  },
+  {
+    "voo_id":127,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8031",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":698.83
+  },
+  {
+    "voo_id":128,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6722",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":759.05
+  },
+  {
+    "voo_id":129,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9705",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":718.72
+  },
+  {
+    "voo_id":130,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8181",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":664.26
+  },
+  {
+    "voo_id":131,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7781",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":852.55
+  },
+  {
+    "voo_id":132,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5869",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":689.75
+  },
+  {
+    "voo_id":133,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8154",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":886.01
+  },
+  {
+    "voo_id":134,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2520",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":712.3
+  },
+  {
+    "voo_id":135,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9613",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":799.8
+  },
+  {
+    "voo_id":136,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4245",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":892.99
+  },
+  {
+    "voo_id":137,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2958",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":750.98
+  },
+  {
+    "voo_id":138,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2899",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":884.75
+  },
+  {
+    "voo_id":139,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3548",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":923.14
+  },
+  {
+    "voo_id":140,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9274",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":729.46
+  },
+  {
+    "voo_id":141,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1731",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":770.27
+  },
+  {
+    "voo_id":142,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2621",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":745.14
+  },
+  {
+    "voo_id":143,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5027",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":697.7
+  },
+  {
+    "voo_id":144,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3664",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":781.23
+  },
+  {
+    "voo_id":145,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1684",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":740.43
+  },
+  {
+    "voo_id":146,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1438",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":669.21
+  },
+  {
+    "voo_id":147,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3921",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":731.53
+  },
+  {
+    "voo_id":148,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3626",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":766.94
+  },
+  {
+    "voo_id":149,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9394",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":676.52
+  },
+  {
+    "voo_id":150,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3392",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":686.34
+  },
+  {
+    "voo_id":151,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1004",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":823.07
+  },
+  {
+    "voo_id":152,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8452",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":704.77
+  },
+  {
+    "voo_id":153,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4630",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":745.96
+  },
+  {
+    "voo_id":154,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5039",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":833.9
+  },
+  {
+    "voo_id":155,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2835",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":761.91
+  },
+  {
+    "voo_id":156,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5633",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":967.92
+  },
+  {
+    "voo_id":157,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1707",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":815.7
+  },
+  {
+    "voo_id":158,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9010",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":775.84
+  },
+  {
+    "voo_id":101,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4252",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":872.36
+  },
+  {
+    "voo_id":159,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2673",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":827.57
+  },
+  {
+    "voo_id":160,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9822",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":897.9
+  },
+  {
+    "voo_id":161,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9416",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":751.16
+  },
+  {
+    "voo_id":162,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6851",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":644.9
+  },
+  {
+    "voo_id":163,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7515",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":720.38
+  },
+  {
+    "voo_id":164,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3683",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":811.27
+  },
+  {
+    "voo_id":165,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5036",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":687.16
+  },
+  {
+    "voo_id":166,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9463",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":830.69
+  },
+  {
+    "voo_id":167,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1523",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":660.37
+  },
+  {
+    "voo_id":168,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1312",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":746.3
+  },
+  {
+    "voo_id":169,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6313",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":773.12
+  },
+  {
+    "voo_id":170,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2054",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":658.85
+  },
+  {
+    "voo_id":171,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6023",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":715.47
+  },
+  {
+    "voo_id":172,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3487",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":874.42
+  },
+  {
+    "voo_id":173,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6574",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":824.9
+  },
+  {
+    "voo_id":174,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6391",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":839.98
+  },
+  {
+    "voo_id":15,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7874",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":924.54
+  },
+  {
+    "voo_id":175,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7306",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":908.78
+  },
+  {
+    "voo_id":176,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6616",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":739.87
+  },
+  {
+    "voo_id":177,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2605",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":798.33
+  },
+  {
+    "voo_id":178,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3526",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":749.71
+  },
+  {
+    "voo_id":179,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4176",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":805.99
+  },
+  {
+    "voo_id":180,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5103",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":855.82
+  },
+  {
+    "voo_id":181,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3067",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":695.27
+  },
+  {
+    "voo_id":182,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9702",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":809.3
+  },
+  {
+    "voo_id":183,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5389",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":842.92
+  },
+  {
+    "voo_id":184,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1144",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":744.5
+  },
+  {
+    "voo_id":185,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1540",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":970.87
+  },
+  {
+    "voo_id":186,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9571",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":778.26
+  },
+  {
+    "voo_id":187,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8763",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":886.42
+  },
+  {
+    "voo_id":188,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5740",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":792.93
+  },
+  {
+    "voo_id":189,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7445",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":791.91
+  },
+  {
+    "voo_id":190,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9669",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":972.83
+  },
+  {
+    "voo_id":191,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6326",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":766.08
+  },
+  {
+    "voo_id":192,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8212",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":863.94
+  },
+  {
+    "voo_id":193,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6672",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":708.48
+  },
+  {
+    "voo_id":194,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2303",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":759.73
+  },
+  {
+    "voo_id":195,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8515",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":742.42
+  },
+  {
+    "voo_id":196,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6342",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":868.71
+  },
+  {
+    "voo_id":197,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4529",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":766.28
+  },
+  {
+    "voo_id":198,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6789",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":769.08
+  },
+  {
+    "voo_id":199,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6223",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":730.49
+  },
+  {
+    "voo_id":200,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8887",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":752.82
+  },
+  {
+    "voo_id":201,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3722",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":997.76
+  },
+  {
+    "voo_id":202,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9837",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":754.76
+  },
+  {
+    "voo_id":203,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1682",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":792.11
+  },
+  {
+    "voo_id":204,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1980",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":843.23
+  },
+  {
+    "voo_id":122,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9442",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":750.62
+  },
+  {
+    "voo_id":205,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9133",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":782.21
+  },
+  {
+    "voo_id":206,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2450",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":914.43
+  },
+  {
+    "voo_id":207,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4926",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":856.99
+  },
+  {
+    "voo_id":208,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3132",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":902.45
+  },
+  {
+    "voo_id":209,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7688",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":900.16
+  },
+  {
+    "voo_id":210,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3846",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":660.8
+  },
+  {
+    "voo_id":211,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5232",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":830.55
+  },
+  {
+    "voo_id":212,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7347",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":721.25
+  },
+  {
+    "voo_id":213,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4678",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":767.98
+  },
+  {
+    "voo_id":214,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3069",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":840.17
+  },
+  {
+    "voo_id":215,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5850",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":724.03
+  },
+  {
+    "voo_id":216,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9361",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":816.95
+  },
+  {
+    "voo_id":217,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1882",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":880.62
+  },
+  {
+    "voo_id":125,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2011",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":733.0
+  },
+  {
+    "voo_id":218,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9368",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":806.5
+  },
+  {
+    "voo_id":219,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9573",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":729.4
+  },
+  {
+    "voo_id":220,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6717",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":594.42
+  },
+  {
+    "voo_id":221,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5589",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":608.87
+  },
+  {
+    "voo_id":222,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9701",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":1019.13
+  },
+  {
+    "voo_id":223,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8525",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":806.99
+  },
+  {
+    "voo_id":224,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3370",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":878.79
+  },
+  {
+    "voo_id":225,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4139",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":791.81
+  },
+  {
+    "voo_id":226,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2136",
+    "origem":"GRU",
+    "destino":"GIG",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":819.94
+  },
+  {
+    "voo_id":227,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5417",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":709.45
+  },
+  {
+    "voo_id":228,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6932",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":899.06
+  },
+  {
+    "voo_id":229,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4711",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":905.63
+  },
+  {
+    "voo_id":230,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1009",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":878.33
+  },
+  {
+    "voo_id":231,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6713",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":516.84
+  },
+  {
+    "voo_id":232,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9381",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":756.7
+  },
+  {
+    "voo_id":233,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5591",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":796.73
+  },
+  {
+    "voo_id":234,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4718",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":801.4
+  },
+  {
+    "voo_id":235,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2126",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":837.19
+  },
+  {
+    "voo_id":236,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5275",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":711.94
+  },
+  {
+    "voo_id":237,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5721",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":773.13
+  },
+  {
+    "voo_id":238,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6685",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":743.08
+  },
+  {
+    "voo_id":239,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7056",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":700.55
+  },
+  {
+    "voo_id":240,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9390",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":840.25
+  },
+  {
+    "voo_id":241,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6910",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":821.51
+  },
+  {
+    "voo_id":242,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3504",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":800.16
+  },
+  {
+    "voo_id":243,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3728",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":530.79
+  },
+  {
+    "voo_id":244,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8802",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":810.6
+  },
+  {
+    "voo_id":245,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9618",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":707.94
+  },
+  {
+    "voo_id":246,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3731",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":826.56
+  },
+  {
+    "voo_id":247,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9361",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":885.81
+  },
+  {
+    "voo_id":248,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2016",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":847.34
+  },
+  {
+    "voo_id":249,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1665",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":758.72
+  },
+  {
+    "voo_id":250,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1611",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":767.23
+  },
+  {
+    "voo_id":251,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5075",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":728.49
+  },
+  {
+    "voo_id":252,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1946",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":723.68
+  },
+  {
+    "voo_id":253,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3781",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":806.4
+  },
+  {
+    "voo_id":254,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7740",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":936.3
+  },
+  {
+    "voo_id":255,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9037",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":794.37
+  },
+  {
+    "voo_id":256,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7742",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":802.72
+  },
+  {
+    "voo_id":257,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9410",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":733.43
+  },
+  {
+    "voo_id":258,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8190",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":934.94
+  },
+  {
+    "voo_id":259,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1747",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":878.53
+  },
+  {
+    "voo_id":260,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4155",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":802.23
+  },
+  {
+    "voo_id":261,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9304",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":607.92
+  },
+  {
+    "voo_id":262,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8750",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":797.25
+  },
+  {
+    "voo_id":263,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5714",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":749.39
+  },
+  {
+    "voo_id":264,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8085",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":878.62
+  },
+  {
+    "voo_id":265,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9419",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":973.37
+  },
+  {
+    "voo_id":266,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2940",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":935.62
+  },
+  {
+    "voo_id":267,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1534",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":750.79
+  },
+  {
+    "voo_id":268,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9756",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":807.06
+  },
+  {
+    "voo_id":269,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1832",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":868.32
+  },
+  {
+    "voo_id":270,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4648",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":840.95
+  },
+  {
+    "voo_id":271,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6760",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":954.88
+  },
+  {
+    "voo_id":272,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3637",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":979.16
+  },
+  {
+    "voo_id":273,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8544",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":884.46
+  },
+  {
+    "voo_id":274,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1195",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":821.4
+  },
+  {
+    "voo_id":275,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9876",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":763.28
+  },
+  {
+    "voo_id":276,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5766",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":876.04
+  },
+  {
+    "voo_id":277,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5508",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":995.0
+  },
+  {
+    "voo_id":278,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5991",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":636.23
+  },
+  {
+    "voo_id":279,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1770",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":861.29
+  },
+  {
+    "voo_id":280,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8067",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":800.73
+  },
+  {
+    "voo_id":281,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8771",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":892.35
+  },
+  {
+    "voo_id":282,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1038",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":1000.41
+  },
+  {
+    "voo_id":283,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2650",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":948.4
+  },
+  {
+    "voo_id":284,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6780",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":876.79
+  },
+  {
+    "voo_id":285,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9318",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":889.18
+  },
+  {
+    "voo_id":286,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9819",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":779.12
+  },
+  {
+    "voo_id":287,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7505",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":830.44
+  },
+  {
+    "voo_id":288,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3266",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":913.09
+  },
+  {
+    "voo_id":289,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7656",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":978.49
+  },
+  {
+    "voo_id":290,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9897",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":920.85
+  },
+  {
+    "voo_id":291,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6880",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":1024.4
+  },
+  {
+    "voo_id":292,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2159",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":929.59
+  },
+  {
+    "voo_id":293,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1957",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":618.54
+  },
+  {
+    "voo_id":294,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8161",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":842.48
+  },
+  {
+    "voo_id":295,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8329",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":895.21
+  },
+  {
+    "voo_id":296,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7682",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":997.49
+  },
+  {
+    "voo_id":297,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4109",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":893.76
+  },
+  {
+    "voo_id":298,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5166",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":976.47
+  },
+  {
+    "voo_id":299,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6074",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":865.26
+  },
+  {
+    "voo_id":300,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9723",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":884.74
+  },
+  {
+    "voo_id":301,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7669",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":808.03
+  },
+  {
+    "voo_id":302,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3133",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":637.61
+  },
+  {
+    "voo_id":303,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4004",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":1005.2
+  },
+  {
+    "voo_id":304,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3839",
+    "origem":"CNF",
+    "destino":"SSA",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":903.78
+  },
+  {
+    "voo_id":305,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8675",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":407.25
+  },
+  {
+    "voo_id":306,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4207",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":408.79
+  },
+  {
+    "voo_id":307,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9566",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":570.14
+  },
+  {
+    "voo_id":308,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7201",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":345.85
+  },
+  {
+    "voo_id":309,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7933",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":627.77
+  },
+  {
+    "voo_id":310,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5847",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":599.97
+  },
+  {
+    "voo_id":311,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5348",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":634.88
+  },
+  {
+    "voo_id":312,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2465",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":721.8
+  },
+  {
+    "voo_id":313,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5795",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":580.58
+  },
+  {
+    "voo_id":314,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9185",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":597.89
+  },
+  {
+    "voo_id":315,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8967",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":483.81
+  },
+  {
+    "voo_id":316,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1348",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":664.63
+  },
+  {
+    "voo_id":317,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3998",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":530.2
+  },
+  {
+    "voo_id":318,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6591",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":563.86
+  },
+  {
+    "voo_id":319,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8526",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":531.42
+  },
+  {
+    "voo_id":320,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1222",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":608.61
+  },
+  {
+    "voo_id":321,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3858",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":557.23
+  },
+  {
+    "voo_id":322,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8211",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":707.49
+  },
+  {
+    "voo_id":323,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5965",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":577.8
+  },
+  {
+    "voo_id":324,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3198",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":708.53
+  },
+  {
+    "voo_id":325,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7487",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":585.97
+  },
+  {
+    "voo_id":326,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6488",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":693.45
+  },
+  {
+    "voo_id":327,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6728",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":644.63
+  },
+  {
+    "voo_id":328,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1054",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":632.0
+  },
+  {
+    "voo_id":329,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6662",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":570.25
+  },
+  {
+    "voo_id":330,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9533",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":621.5
+  },
+  {
+    "voo_id":331,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5049",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":537.43
+  },
+  {
+    "voo_id":332,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7828",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":616.48
+  },
+  {
+    "voo_id":333,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7901",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":529.05
+  },
+  {
+    "voo_id":334,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5338",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":643.78
+  },
+  {
+    "voo_id":335,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9497",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":723.82
+  },
+  {
+    "voo_id":336,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3322",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":732.24
+  },
+  {
+    "voo_id":337,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2278",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":626.08
+  },
+  {
+    "voo_id":338,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1835",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":684.6
+  },
+  {
+    "voo_id":339,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7741",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":510.47
+  },
+  {
+    "voo_id":340,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3392",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":406.43
+  },
+  {
+    "voo_id":341,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8837",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":580.86
+  },
+  {
+    "voo_id":342,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4161",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":576.77
+  },
+  {
+    "voo_id":343,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5441",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":607.5
+  },
+  {
+    "voo_id":344,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9247",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":720.73
+  },
+  {
+    "voo_id":345,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8217",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":638.62
+  },
+  {
+    "voo_id":346,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9014",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":654.45
+  },
+  {
+    "voo_id":347,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8387",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":674.81
+  },
+  {
+    "voo_id":348,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5753",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":576.95
+  },
+  {
+    "voo_id":349,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1245",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":659.98
+  },
+  {
+    "voo_id":350,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5478",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":563.64
+  },
+  {
+    "voo_id":351,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8516",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":665.6
+  },
+  {
+    "voo_id":352,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1035",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":506.63
+  },
+  {
+    "voo_id":353,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1508",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":769.65
+  },
+  {
+    "voo_id":354,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4727",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":659.38
+  },
+  {
+    "voo_id":355,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1192",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":672.81
+  },
+  {
+    "voo_id":356,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3529",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":627.85
+  },
+  {
+    "voo_id":357,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3897",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":583.91
+  },
+  {
+    "voo_id":358,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5917",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":649.06
+  },
+  {
+    "voo_id":359,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8671",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":518.47
+  },
+  {
+    "voo_id":360,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5570",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":645.67
+  },
+  {
+    "voo_id":361,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2859",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":588.83
+  },
+  {
+    "voo_id":362,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9526",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":614.28
+  },
+  {
+    "voo_id":363,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8767",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":595.57
+  },
+  {
+    "voo_id":364,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6759",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":674.99
+  },
+  {
+    "voo_id":365,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8367",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":597.36
+  },
+  {
+    "voo_id":366,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7905",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":695.32
+  },
+  {
+    "voo_id":367,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2299",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":602.7
+  },
+  {
+    "voo_id":368,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2272",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":761.48
+  },
+  {
+    "voo_id":369,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2867",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":675.75
+  },
+  {
+    "voo_id":370,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6043",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":628.03
+  },
+  {
+    "voo_id":371,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2485",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":521.55
+  },
+  {
+    "voo_id":372,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5468",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":459.24
+  },
+  {
+    "voo_id":373,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1695",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":404.76
+  },
+  {
+    "voo_id":374,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3445",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":622.6
+  },
+  {
+    "voo_id":375,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6873",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":541.02
+  },
+  {
+    "voo_id":376,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9948",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":625.45
+  },
+  {
+    "voo_id":377,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2995",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":551.39
+  },
+  {
+    "voo_id":378,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2616",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":797.11
+  },
+  {
+    "voo_id":379,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2697",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":639.02
+  },
+  {
+    "voo_id":380,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9753",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":761.59
+  },
+  {
+    "voo_id":381,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3285",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":691.15
+  },
+  {
+    "voo_id":382,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1333",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":759.89
+  },
+  {
+    "voo_id":383,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3733",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":638.36
+  },
+  {
+    "voo_id":384,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1993",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":720.14
+  },
+  {
+    "voo_id":385,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9677",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":564.57
+  },
+  {
+    "voo_id":386,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4625",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":546.49
+  },
+  {
+    "voo_id":387,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4107",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":700.38
+  },
+  {
+    "voo_id":388,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2209",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":586.3
+  },
+  {
+    "voo_id":389,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3460",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":723.12
+  },
+  {
+    "voo_id":390,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4263",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":546.3
+  },
+  {
+    "voo_id":391,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9837",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":699.87
+  },
+  {
+    "voo_id":392,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4759",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":698.89
+  },
+  {
+    "voo_id":393,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9880",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":795.98
+  },
+  {
+    "voo_id":394,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7336",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":661.42
+  },
+  {
+    "voo_id":395,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4893",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":735.64
+  },
+  {
+    "voo_id":396,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2578",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":671.77
+  },
+  {
+    "voo_id":397,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2451",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":630.74
+  },
+  {
+    "voo_id":398,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5896",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":706.43
+  },
+  {
+    "voo_id":399,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8719",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":568.92
+  },
+  {
+    "voo_id":400,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8822",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":667.1
+  },
+  {
+    "voo_id":401,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9014",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":597.9
+  },
+  {
+    "voo_id":402,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4997",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":673.84
+  },
+  {
+    "voo_id":403,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4973",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":532.85
+  },
+  {
+    "voo_id":404,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5724",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":823.75
+  },
+  {
+    "voo_id":405,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3902",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":646.88
+  },
+  {
+    "voo_id":406,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2978",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":732.87
+  },
+  {
+    "voo_id":407,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8773",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":694.58
+  },
+  {
+    "voo_id":408,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1395",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":828.51
+  },
+  {
+    "voo_id":409,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5226",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":713.49
+  },
+  {
+    "voo_id":410,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2283",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":663.12
+  },
+  {
+    "voo_id":411,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8564",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":542.36
+  },
+  {
+    "voo_id":412,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7840",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":555.43
+  },
+  {
+    "voo_id":413,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1786",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":693.05
+  },
+  {
+    "voo_id":414,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6484",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":631.33
+  },
+  {
+    "voo_id":415,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9087",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":732.96
+  },
+  {
+    "voo_id":416,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6654",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":571.54
+  },
+  {
+    "voo_id":417,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8136",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":758.12
+  },
+  {
+    "voo_id":418,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9987",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":682.71
+  },
+  {
+    "voo_id":419,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1239",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":734.53
+  },
+  {
+    "voo_id":420,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5792",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":712.25
+  },
+  {
+    "voo_id":421,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7367",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":800.97
+  },
+  {
+    "voo_id":422,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6038",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":719.53
+  },
+  {
+    "voo_id":423,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4160",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":676.9
+  },
+  {
+    "voo_id":424,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5365",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":605.04
+  },
+  {
+    "voo_id":425,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1922",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":700.19
+  },
+  {
+    "voo_id":426,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1079",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":649.17
+  },
+  {
+    "voo_id":427,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6626",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":693.38
+  },
+  {
+    "voo_id":428,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1152",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":648.73
+  },
+  {
+    "voo_id":429,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6911",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":669.69
+  },
+  {
+    "voo_id":430,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2222",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":638.71
+  },
+  {
+    "voo_id":431,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3084",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":776.15
+  },
+  {
+    "voo_id":432,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9594",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":622.05
+  },
+  {
+    "voo_id":433,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6114",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":736.12
+  },
+  {
+    "voo_id":434,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9243",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":650.13
+  },
+  {
+    "voo_id":435,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6643",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":722.17
+  },
+  {
+    "voo_id":436,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8807",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":666.41
+  },
+  {
+    "voo_id":437,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3975",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":747.76
+  },
+  {
+    "voo_id":438,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3590",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":558.84
+  },
+  {
+    "voo_id":439,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5082",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":519.17
+  },
+  {
+    "voo_id":440,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2566",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":462.77
+  },
+  {
+    "voo_id":441,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2604",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":516.0
+  },
+  {
+    "voo_id":442,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6372",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":411.5
+  },
+  {
+    "voo_id":443,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3845",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":729.63
+  },
+  {
+    "voo_id":444,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9314",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":652.0
+  },
+  {
+    "voo_id":445,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2779",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":840.39
+  },
+  {
+    "voo_id":446,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7366",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":685.68
+  },
+  {
+    "voo_id":447,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3044",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":840.58
+  },
+  {
+    "voo_id":448,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3166",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":626.7
+  },
+  {
+    "voo_id":449,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1945",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":843.34
+  },
+  {
+    "voo_id":450,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8018",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":683.41
+  },
+  {
+    "voo_id":451,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7454",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":733.99
+  },
+  {
+    "voo_id":452,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4896",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":587.14
+  },
+  {
+    "voo_id":453,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7212",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":735.2
+  },
+  {
+    "voo_id":454,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6097",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":673.21
+  },
+  {
+    "voo_id":455,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9955",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":624.55
+  },
+  {
+    "voo_id":456,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6493",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":730.32
+  },
+  {
+    "voo_id":457,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3406",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":870.0
+  },
+  {
+    "voo_id":458,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7934",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":654.38
+  },
+  {
+    "voo_id":459,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8500",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":840.01
+  },
+  {
+    "voo_id":460,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6290",
+    "origem":"POA",
+    "destino":"REC",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":688.66
+  },
+  {
+    "voo_id":461,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9023",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":548.51
+  },
+  {
+    "voo_id":462,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6960",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":620.3
+  },
+  {
+    "voo_id":463,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7036",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":677.14
+  },
+  {
+    "voo_id":464,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2332",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":622.48
+  },
+  {
+    "voo_id":465,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7953",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":710.46
+  },
+  {
+    "voo_id":466,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1284",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":709.76
+  },
+  {
+    "voo_id":467,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9307",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":658.58
+  },
+  {
+    "voo_id":468,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6634",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":618.07
+  },
+  {
+    "voo_id":469,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9820",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":716.66
+  },
+  {
+    "voo_id":470,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8949",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":619.7
+  },
+  {
+    "voo_id":471,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2971",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":599.44
+  },
+  {
+    "voo_id":472,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3323",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":549.96
+  },
+  {
+    "voo_id":473,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2629",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":715.03
+  },
+  {
+    "voo_id":474,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4974",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":619.87
+  },
+  {
+    "voo_id":475,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1271",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":780.93
+  },
+  {
+    "voo_id":476,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1234",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":712.88
+  },
+  {
+    "voo_id":477,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3744",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":730.52
+  },
+  {
+    "voo_id":478,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6741",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":710.91
+  },
+  {
+    "voo_id":479,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1354",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":721.03
+  },
+  {
+    "voo_id":480,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8802",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":616.97
+  },
+  {
+    "voo_id":481,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5072",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":690.07
+  },
+  {
+    "voo_id":482,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2389",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":566.37
+  },
+  {
+    "voo_id":483,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5538",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":749.58
+  },
+  {
+    "voo_id":484,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4139",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":562.39
+  },
+  {
+    "voo_id":485,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2057",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":664.9
+  },
+  {
+    "voo_id":486,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9360",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":606.09
+  },
+  {
+    "voo_id":487,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1602",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":689.41
+  },
+  {
+    "voo_id":488,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1144",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":757.16
+  },
+  {
+    "voo_id":489,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9863",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":681.87
+  },
+  {
+    "voo_id":490,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8660",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":758.27
+  },
+  {
+    "voo_id":491,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4033",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":762.86
+  },
+  {
+    "voo_id":492,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2149",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":661.4
+  },
+  {
+    "voo_id":493,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4640",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":686.99
+  },
+  {
+    "voo_id":494,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9623",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":595.49
+  },
+  {
+    "voo_id":495,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4662",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":675.57
+  },
+  {
+    "voo_id":496,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6930",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":626.41
+  },
+  {
+    "voo_id":497,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2404",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":723.9
+  },
+  {
+    "voo_id":498,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6373",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":629.13
+  },
+  {
+    "voo_id":499,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9836",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":779.05
+  },
+  {
+    "voo_id":500,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3925",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":734.48
+  },
+  {
+    "voo_id":501,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3602",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":771.36
+  },
+  {
+    "voo_id":502,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2224",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":668.26
+  },
+  {
+    "voo_id":503,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8003",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":813.8
+  },
+  {
+    "voo_id":504,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3577",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":637.02
+  },
+  {
+    "voo_id":505,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4013",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":657.83
+  },
+  {
+    "voo_id":506,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8954",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":612.66
+  },
+  {
+    "voo_id":507,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6270",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":779.82
+  },
+  {
+    "voo_id":508,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4997",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":569.33
+  },
+  {
+    "voo_id":509,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2082",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":761.04
+  },
+  {
+    "voo_id":510,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2010",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":580.98
+  },
+  {
+    "voo_id":511,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4418",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":690.63
+  },
+  {
+    "voo_id":512,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5964",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":565.68
+  },
+  {
+    "voo_id":513,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2919",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":764.13
+  },
+  {
+    "voo_id":514,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5499",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":723.53
+  },
+  {
+    "voo_id":515,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1890",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":770.7
+  },
+  {
+    "voo_id":516,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7116",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":853.64
+  },
+  {
+    "voo_id":517,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3114",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":640.6
+  },
+  {
+    "voo_id":518,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8392",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":777.39
+  },
+  {
+    "voo_id":519,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5841",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":579.14
+  },
+  {
+    "voo_id":520,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8777",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":662.63
+  },
+  {
+    "voo_id":521,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2095",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":640.74
+  },
+  {
+    "voo_id":522,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4910",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":719.71
+  },
+  {
+    "voo_id":523,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8919",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":751.87
+  },
+  {
+    "voo_id":524,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8653",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":586.14
+  },
+  {
+    "voo_id":525,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5691",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":824.91
+  },
+  {
+    "voo_id":526,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2710",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":688.58
+  },
+  {
+    "voo_id":527,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6182",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":827.92
+  },
+  {
+    "voo_id":528,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1139",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":627.11
+  },
+  {
+    "voo_id":529,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9573",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":498.21
+  },
+  {
+    "voo_id":530,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5770",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":651.18
+  },
+  {
+    "voo_id":531,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6253",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":799.63
+  },
+  {
+    "voo_id":532,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7346",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":687.34
+  },
+  {
+    "voo_id":533,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8329",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":583.37
+  },
+  {
+    "voo_id":534,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9034",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":758.3
+  },
+  {
+    "voo_id":535,
+    "companhia":"AeroSul",
+    "numero_voo":"AS2155",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":898.66
+  },
+  {
+    "voo_id":536,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6555",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":699.44
+  },
+  {
+    "voo_id":537,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6482",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":830.07
+  },
+  {
+    "voo_id":538,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4167",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":673.8
+  },
+  {
+    "voo_id":539,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6447",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":698.51
+  },
+  {
+    "voo_id":540,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4596",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":704.16
+  },
+  {
+    "voo_id":541,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1698",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":613.03
+  },
+  {
+    "voo_id":542,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6615",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":783.54
+  },
+  {
+    "voo_id":543,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3419",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":691.38
+  },
+  {
+    "voo_id":544,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5660",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":757.91
+  },
+  {
+    "voo_id":545,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2581",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":697.4
+  },
+  {
+    "voo_id":546,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3369",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":789.4
+  },
+  {
+    "voo_id":547,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8824",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":681.41
+  },
+  {
+    "voo_id":548,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7048",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":827.97
+  },
+  {
+    "voo_id":549,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7455",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":701.0
+  },
+  {
+    "voo_id":550,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8939",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":669.91
+  },
+  {
+    "voo_id":551,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1052",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":823.14
+  },
+  {
+    "voo_id":552,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8875",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":774.68
+  },
+  {
+    "voo_id":553,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8644",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":820.48
+  },
+  {
+    "voo_id":554,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1837",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":681.21
+  },
+  {
+    "voo_id":555,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5486",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":808.18
+  },
+  {
+    "voo_id":556,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4462",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":668.87
+  },
+  {
+    "voo_id":557,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8880",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":797.05
+  },
+  {
+    "voo_id":558,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3058",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":611.28
+  },
+  {
+    "voo_id":559,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7799",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":791.68
+  },
+  {
+    "voo_id":560,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6596",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":693.18
+  },
+  {
+    "voo_id":561,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3884",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":662.67
+  },
+  {
+    "voo_id":562,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6714",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":497.55
+  },
+  {
+    "voo_id":563,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4438",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":836.0
+  },
+  {
+    "voo_id":564,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6720",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":669.58
+  },
+  {
+    "voo_id":565,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3434",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":925.54
+  },
+  {
+    "voo_id":566,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2584",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":775.01
+  },
+  {
+    "voo_id":567,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4511",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":759.51
+  },
+  {
+    "voo_id":568,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5946",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":665.21
+  },
+  {
+    "voo_id":569,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4975",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":706.26
+  },
+  {
+    "voo_id":570,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1111",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":642.66
+  },
+  {
+    "voo_id":571,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3797",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":777.59
+  },
+  {
+    "voo_id":572,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7051",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":667.56
+  },
+  {
+    "voo_id":573,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6617",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":745.65
+  },
+  {
+    "voo_id":574,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1407",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":687.43
+  },
+  {
+    "voo_id":575,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9740",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":898.7
+  },
+  {
+    "voo_id":576,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3481",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":693.04
+  },
+  {
+    "voo_id":577,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8139",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":862.28
+  },
+  {
+    "voo_id":578,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1249",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":682.9
+  },
+  {
+    "voo_id":579,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9452",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":861.83
+  },
+  {
+    "voo_id":580,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1346",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":754.18
+  },
+  {
+    "voo_id":581,
+    "companhia":"AeroSul",
+    "numero_voo":"AS8986",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":749.91
+  },
+  {
+    "voo_id":582,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4081",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":633.91
+  },
+  {
+    "voo_id":583,
+    "companhia":"AeroSul",
+    "numero_voo":"AS6711",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":792.43
+  },
+  {
+    "voo_id":584,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2424",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":626.93
+  },
+  {
+    "voo_id":585,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3268",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":820.12
+  },
+  {
+    "voo_id":586,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5015",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":612.54
+  },
+  {
+    "voo_id":587,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1961",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":811.95
+  },
+  {
+    "voo_id":588,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2160",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":678.7
+  },
+  {
+    "voo_id":589,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7762",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":934.21
+  },
+  {
+    "voo_id":590,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9828",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":795.64
+  },
+  {
+    "voo_id":591,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5311",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":837.01
+  },
+  {
+    "voo_id":592,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2663",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":687.61
+  },
+  {
+    "voo_id":593,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5914",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":940.19
+  },
+  {
+    "voo_id":594,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5967",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":698.56
+  },
+  {
+    "voo_id":595,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4861",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":621.31
+  },
+  {
+    "voo_id":596,
+    "companhia":"AeroSul",
+    "numero_voo":"AS3001",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":774.27
+  },
+  {
+    "voo_id":597,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4470",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":679.79
+  },
+  {
+    "voo_id":598,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9600",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":838.78
+  },
+  {
+    "voo_id":599,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7188",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":630.9
+  },
+  {
+    "voo_id":600,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4532",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":724.71
+  },
+  {
+    "voo_id":601,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3655",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":674.99
+  },
+  {
+    "voo_id":602,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9100",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":931.1
+  },
+  {
+    "voo_id":603,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6477",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":737.41
+  },
+  {
+    "voo_id":604,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9718",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":666.42
+  },
+  {
+    "voo_id":605,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5139",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":595.74
+  },
+  {
+    "voo_id":606,
+    "companhia":"AeroSul",
+    "numero_voo":"AS9927",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":851.85
+  },
+  {
+    "voo_id":607,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4883",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":715.02
+  },
+  {
+    "voo_id":608,
+    "companhia":"AeroSul",
+    "numero_voo":"AS1107",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":838.04
+  },
+  {
+    "voo_id":609,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9013",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":690.03
+  },
+  {
+    "voo_id":610,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7997",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":667.43
+  },
+  {
+    "voo_id":611,
+    "companhia":"AeroSul",
+    "numero_voo":"AS7110",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":738.89
+  },
+  {
+    "voo_id":612,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4434",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":678.1
+  },
+  {
+    "voo_id":613,
+    "companhia":"AeroSul",
+    "numero_voo":"AS5203",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":866.79
+  },
+  {
+    "voo_id":614,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5895",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":830.69
+  },
+  {
+    "voo_id":615,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4544",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":843.08
+  },
+  {
+    "voo_id":616,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2021",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":808.41
+  },
+  {
+    "voo_id":563,
+    "companhia":"AeroSul",
+    "numero_voo":"AS4438",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":874.0
+  },
+  {
+    "voo_id":617,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6116",
+    "origem":"BSB",
+    "destino":"FOR",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":778.37
+  },
+  {
+    "voo_id":618,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1680",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":507.93
+  },
+  {
+    "voo_id":619,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5417",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":487.48
+  },
+  {
+    "voo_id":620,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3122",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":491.74
+  },
+  {
+    "voo_id":621,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9639",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":532.37
+  },
+  {
+    "voo_id":622,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6780",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":533.04
+  },
+  {
+    "voo_id":623,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3000",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":609.17
+  },
+  {
+    "voo_id":624,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4130",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":510.42
+  },
+  {
+    "voo_id":625,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5468",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":599.24
+  },
+  {
+    "voo_id":626,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4811",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":525.92
+  },
+  {
+    "voo_id":627,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4856",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":482.62
+  },
+  {
+    "voo_id":628,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6610",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":486.64
+  },
+  {
+    "voo_id":629,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1176",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":457.43
+  },
+  {
+    "voo_id":630,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3465",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":496.99
+  },
+  {
+    "voo_id":631,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9799",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":518.09
+  },
+  {
+    "voo_id":632,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2040",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":469.29
+  },
+  {
+    "voo_id":633,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7698",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":463.29
+  },
+  {
+    "voo_id":634,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8306",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":518.29
+  },
+  {
+    "voo_id":635,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2512",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":369.49
+  },
+  {
+    "voo_id":636,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1905",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":379.76
+  },
+  {
+    "voo_id":637,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5032",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":600.91
+  },
+  {
+    "voo_id":638,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2213",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":601.11
+  },
+  {
+    "voo_id":639,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7982",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":496.48
+  },
+  {
+    "voo_id":640,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3424",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":520.72
+  },
+  {
+    "voo_id":641,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4073",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":481.0
+  },
+  {
+    "voo_id":642,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5300",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":503.23
+  },
+  {
+    "voo_id":643,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6717",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":466.25
+  },
+  {
+    "voo_id":644,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3146",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":542.23
+  },
+  {
+    "voo_id":645,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4887",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":455.26
+  },
+  {
+    "voo_id":646,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5933",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":507.18
+  },
+  {
+    "voo_id":647,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9221",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":523.7
+  },
+  {
+    "voo_id":648,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5302",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":595.45
+  },
+  {
+    "voo_id":649,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9025",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":403.03
+  },
+  {
+    "voo_id":650,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4557",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":410.26
+  },
+  {
+    "voo_id":651,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7271",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":610.48
+  },
+  {
+    "voo_id":652,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8671",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":540.8
+  },
+  {
+    "voo_id":653,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4477",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":546.54
+  },
+  {
+    "voo_id":654,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9197",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":507.49
+  },
+  {
+    "voo_id":655,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5698",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":500.94
+  },
+  {
+    "voo_id":656,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4064",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":497.68
+  },
+  {
+    "voo_id":657,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1889",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":512.6
+  },
+  {
+    "voo_id":658,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1123",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":540.64
+  },
+  {
+    "voo_id":659,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4494",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":582.82
+  },
+  {
+    "voo_id":660,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4012",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":583.75
+  },
+  {
+    "voo_id":661,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5819",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":616.87
+  },
+  {
+    "voo_id":662,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8237",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":646.77
+  },
+  {
+    "voo_id":663,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9173",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":496.39
+  },
+  {
+    "voo_id":664,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3240",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":490.44
+  },
+  {
+    "voo_id":665,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7056",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":523.85
+  },
+  {
+    "voo_id":666,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8407",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":533.45
+  },
+  {
+    "voo_id":667,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8991",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":557.29
+  },
+  {
+    "voo_id":668,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7045",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":544.9
+  },
+  {
+    "voo_id":669,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5124",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":590.63
+  },
+  {
+    "voo_id":670,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9024",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":618.9
+  },
+  {
+    "voo_id":671,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9284",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":598.2
+  },
+  {
+    "voo_id":672,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9469",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":583.55
+  },
+  {
+    "voo_id":673,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1832",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":559.07
+  },
+  {
+    "voo_id":674,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8717",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":599.73
+  },
+  {
+    "voo_id":675,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2738",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":527.73
+  },
+  {
+    "voo_id":676,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1742",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":567.44
+  },
+  {
+    "voo_id":677,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2641",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":496.86
+  },
+  {
+    "voo_id":678,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3130",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":563.11
+  },
+  {
+    "voo_id":679,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5338",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":498.41
+  },
+  {
+    "voo_id":680,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9057",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":554.47
+  },
+  {
+    "voo_id":681,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2189",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":597.48
+  },
+  {
+    "voo_id":682,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2026",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":568.13
+  },
+  {
+    "voo_id":683,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5370",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":608.26
+  },
+  {
+    "voo_id":684,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5914",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":560.15
+  },
+  {
+    "voo_id":685,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6168",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":654.87
+  },
+  {
+    "voo_id":686,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4734",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":561.26
+  },
+  {
+    "voo_id":687,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2306",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":525.38
+  },
+  {
+    "voo_id":688,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8977",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":594.13
+  },
+  {
+    "voo_id":689,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1765",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":534.47
+  },
+  {
+    "voo_id":690,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7970",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":567.0
+  },
+  {
+    "voo_id":691,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1194",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":372.61
+  },
+  {
+    "voo_id":692,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2351",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":387.97
+  },
+  {
+    "voo_id":693,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3565",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":628.42
+  },
+  {
+    "voo_id":694,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7197",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":611.4
+  },
+  {
+    "voo_id":695,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6771",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":592.86
+  },
+  {
+    "voo_id":696,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4541",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":628.81
+  },
+  {
+    "voo_id":697,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7482",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":640.94
+  },
+  {
+    "voo_id":698,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3132",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":539.67
+  },
+  {
+    "voo_id":699,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7182",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":526.71
+  },
+  {
+    "voo_id":700,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7541",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":518.63
+  },
+  {
+    "voo_id":701,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9412",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":578.26
+  },
+  {
+    "voo_id":702,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5556",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":592.88
+  },
+  {
+    "voo_id":703,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5862",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":511.22
+  },
+  {
+    "voo_id":704,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2207",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":570.11
+  },
+  {
+    "voo_id":705,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8920",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":586.87
+  },
+  {
+    "voo_id":706,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6116",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":607.64
+  },
+  {
+    "voo_id":707,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9876",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":630.91
+  },
+  {
+    "voo_id":708,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9729",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":643.31
+  },
+  {
+    "voo_id":709,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4109",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":652.01
+  },
+  {
+    "voo_id":710,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5842",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":539.27
+  },
+  {
+    "voo_id":711,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2256",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":602.26
+  },
+  {
+    "voo_id":712,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5757",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":539.51
+  },
+  {
+    "voo_id":713,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3373",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":548.96
+  },
+  {
+    "voo_id":714,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5203",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":516.97
+  },
+  {
+    "voo_id":715,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3594",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":502.59
+  },
+  {
+    "voo_id":716,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1876",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":574.82
+  },
+  {
+    "voo_id":717,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1257",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":658.35
+  },
+  {
+    "voo_id":718,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2407",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":617.73
+  },
+  {
+    "voo_id":719,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6000",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":625.26
+  },
+  {
+    "voo_id":720,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6435",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":687.98
+  },
+  {
+    "voo_id":678,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3130",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":554.92
+  },
+  {
+    "voo_id":721,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4267",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":599.42
+  },
+  {
+    "voo_id":722,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6619",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":542.46
+  },
+  {
+    "voo_id":723,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2874",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":519.13
+  },
+  {
+    "voo_id":724,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1107",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":505.41
+  },
+  {
+    "voo_id":725,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5012",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":525.52
+  },
+  {
+    "voo_id":726,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7682",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":584.87
+  },
+  {
+    "voo_id":727,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6137",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":498.82
+  },
+  {
+    "voo_id":728,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5343",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":586.65
+  },
+  {
+    "voo_id":729,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8158",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":610.98
+  },
+  {
+    "voo_id":730,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5835",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":571.51
+  },
+  {
+    "voo_id":731,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7457",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":637.92
+  },
+  {
+    "voo_id":732,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5236",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":616.2
+  },
+  {
+    "voo_id":733,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6199",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":507.27
+  },
+  {
+    "voo_id":734,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7238",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":605.41
+  },
+  {
+    "voo_id":735,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9906",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":510.59
+  },
+  {
+    "voo_id":736,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4230",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":555.27
+  },
+  {
+    "voo_id":737,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1686",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":557.81
+  },
+  {
+    "voo_id":738,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5243",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":576.65
+  },
+  {
+    "voo_id":739,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9649",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":603.33
+  },
+  {
+    "voo_id":694,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7197",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":569.09
+  },
+  {
+    "voo_id":740,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6972",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":601.46
+  },
+  {
+    "voo_id":741,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7732",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":624.77
+  },
+  {
+    "voo_id":742,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8292",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":670.7
+  },
+  {
+    "voo_id":743,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7154",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":648.75
+  },
+  {
+    "voo_id":744,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9915",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":699.4
+  },
+  {
+    "voo_id":745,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7435",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":586.59
+  },
+  {
+    "voo_id":746,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6814",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":582.69
+  },
+  {
+    "voo_id":747,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8214",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":546.34
+  },
+  {
+    "voo_id":748,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6628",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":565.09
+  },
+  {
+    "voo_id":749,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8795",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":531.76
+  },
+  {
+    "voo_id":750,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4661",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":532.95
+  },
+  {
+    "voo_id":751,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7153",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":546.38
+  },
+  {
+    "voo_id":752,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9886",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":547.59
+  },
+  {
+    "voo_id":753,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4924",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":573.71
+  },
+  {
+    "voo_id":754,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4943",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":617.11
+  },
+  {
+    "voo_id":755,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9415",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":588.3
+  },
+  {
+    "voo_id":756,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2136",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":707.57
+  },
+  {
+    "voo_id":757,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5599",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":647.31
+  },
+  {
+    "voo_id":758,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6437",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":706.78
+  },
+  {
+    "voo_id":759,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6114",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":547.34
+  },
+  {
+    "voo_id":760,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2487",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":548.12
+  },
+  {
+    "voo_id":761,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8265",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":552.02
+  },
+  {
+    "voo_id":762,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1589",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":600.04
+  },
+  {
+    "voo_id":763,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2026",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":573.18
+  },
+  {
+    "voo_id":764,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4717",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":615.74
+  },
+  {
+    "voo_id":765,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2033",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":543.24
+  },
+  {
+    "voo_id":766,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7509",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":547.87
+  },
+  {
+    "voo_id":767,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4594",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":676.57
+  },
+  {
+    "voo_id":768,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2272",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":714.66
+  },
+  {
+    "voo_id":769,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4680",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":585.79
+  },
+  {
+    "voo_id":770,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3976",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":668.71
+  },
+  {
+    "voo_id":771,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9275",
+    "origem":"GRU",
+    "destino":"CWB",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":724.1
+  },
+  {
+    "voo_id":772,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3894",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":252.25
+  },
+  {
+    "voo_id":773,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3815",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":307.7
+  },
+  {
+    "voo_id":774,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3465",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-15 00:00:00.000000",
+    "preco":260.39
+  },
+  {
+    "voo_id":775,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2059",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":269.24
+  },
+  {
+    "voo_id":776,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9993",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-16 00:00:00.000000",
+    "preco":297.13
+  },
+  {
+    "voo_id":777,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2357",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":259.82
+  },
+  {
+    "voo_id":778,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2903",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":277.33
+  },
+  {
+    "voo_id":779,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7677",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-17 00:00:00.000000",
+    "preco":266.91
+  },
+  {
+    "voo_id":780,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2105",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":278.33
+  },
+  {
+    "voo_id":781,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4665",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":340.19
+  },
+  {
+    "voo_id":782,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5954",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-18 00:00:00.000000",
+    "preco":299.16
+  },
+  {
+    "voo_id":783,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6954",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-19 00:00:00.000000",
+    "preco":321.75
+  },
+  {
+    "voo_id":784,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6520",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-20 00:00:00.000000",
+    "preco":346.29
+  },
+  {
+    "voo_id":785,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6291",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":277.16
+  },
+  {
+    "voo_id":786,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4948",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":300.37
+  },
+  {
+    "voo_id":787,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8834",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-21 00:00:00.000000",
+    "preco":282.52
+  },
+  {
+    "voo_id":788,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4854",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":257.19
+  },
+  {
+    "voo_id":789,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9858",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":268.56
+  },
+  {
+    "voo_id":790,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8591",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-22 00:00:00.000000",
+    "preco":293.96
+  },
+  {
+    "voo_id":791,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9296",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":263.54
+  },
+  {
+    "voo_id":792,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2315",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":268.82
+  },
+  {
+    "voo_id":793,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1563",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-23 00:00:00.000000",
+    "preco":274.11
+  },
+  {
+    "voo_id":794,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3175",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":248.07
+  },
+  {
+    "voo_id":795,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6873",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":294.99
+  },
+  {
+    "voo_id":796,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8301",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-24 00:00:00.000000",
+    "preco":260.9
+  },
+  {
+    "voo_id":797,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6709",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":280.88
+  },
+  {
+    "voo_id":798,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9755",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":296.49
+  },
+  {
+    "voo_id":799,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8030",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-25 00:00:00.000000",
+    "preco":337.96
+  },
+  {
+    "voo_id":800,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3791",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":299.77
+  },
+  {
+    "voo_id":801,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2851",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":322.22
+  },
+  {
+    "voo_id":802,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9639",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-26 00:00:00.000000",
+    "preco":296.78
+  },
+  {
+    "voo_id":803,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5094",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":353.08
+  },
+  {
+    "voo_id":804,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8493",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-27 00:00:00.000000",
+    "preco":322.18
+  },
+  {
+    "voo_id":805,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9087",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":274.51
+  },
+  {
+    "voo_id":806,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7310",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-28 00:00:00.000000",
+    "preco":266.25
+  },
+  {
+    "voo_id":807,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4386",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":270.2
+  },
+  {
+    "voo_id":808,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8681",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":310.03
+  },
+  {
+    "voo_id":809,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8207",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-29 00:00:00.000000",
+    "preco":269.27
+  },
+  {
+    "voo_id":810,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6887",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":286.29
+  },
+  {
+    "voo_id":811,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5690",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-09-30 00:00:00.000000",
+    "preco":262.65
+  },
+  {
+    "voo_id":812,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6599",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":249.78
+  },
+  {
+    "voo_id":813,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2520",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-01 00:00:00.000000",
+    "preco":300.43
+  },
+  {
+    "voo_id":814,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8193",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":313.48
+  },
+  {
+    "voo_id":815,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2393",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":346.52
+  },
+  {
+    "voo_id":816,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3321",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-02 00:00:00.000000",
+    "preco":342.0
+  },
+  {
+    "voo_id":817,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8062",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":306.55
+  },
+  {
+    "voo_id":818,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4608",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-03 00:00:00.000000",
+    "preco":320.76
+  },
+  {
+    "voo_id":819,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5324",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":283.94
+  },
+  {
+    "voo_id":820,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6147",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":309.1
+  },
+  {
+    "voo_id":821,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9200",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-04 00:00:00.000000",
+    "preco":328.62
+  },
+  {
+    "voo_id":822,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7094",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":313.19
+  },
+  {
+    "voo_id":823,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1092",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-05 00:00:00.000000",
+    "preco":287.82
+  },
+  {
+    "voo_id":824,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1704",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":271.71
+  },
+  {
+    "voo_id":825,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9152",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-06 00:00:00.000000",
+    "preco":290.44
+  },
+  {
+    "voo_id":826,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6372",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":257.84
+  },
+  {
+    "voo_id":827,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6765",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":314.18
+  },
+  {
+    "voo_id":828,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8887",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-07 00:00:00.000000",
+    "preco":292.26
+  },
+  {
+    "voo_id":829,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6333",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":285.94
+  },
+  {
+    "voo_id":830,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2407",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":300.62
+  },
+  {
+    "voo_id":831,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9709",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-08 00:00:00.000000",
+    "preco":307.56
+  },
+  {
+    "voo_id":832,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5687",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-09 00:00:00.000000",
+    "preco":348.06
+  },
+  {
+    "voo_id":833,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4523",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":284.76
+  },
+  {
+    "voo_id":834,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6152",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":304.35
+  },
+  {
+    "voo_id":835,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6011",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-10 00:00:00.000000",
+    "preco":312.46
+  },
+  {
+    "voo_id":836,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5215",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":324.3
+  },
+  {
+    "voo_id":837,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3859",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":339.25
+  },
+  {
+    "voo_id":838,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4231",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-11 00:00:00.000000",
+    "preco":322.97
+  },
+  {
+    "voo_id":839,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4343",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":252.96
+  },
+  {
+    "voo_id":840,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6974",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-12 00:00:00.000000",
+    "preco":284.36
+  },
+  {
+    "voo_id":841,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8012",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":299.39
+  },
+  {
+    "voo_id":842,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1281",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":290.53
+  },
+  {
+    "voo_id":843,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9777",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-13 00:00:00.000000",
+    "preco":279.93
+  },
+  {
+    "voo_id":844,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6723",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":254.87
+  },
+  {
+    "voo_id":845,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4672",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":304.89
+  },
+  {
+    "voo_id":846,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9349",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-14 00:00:00.000000",
+    "preco":270.95
+  },
+  {
+    "voo_id":847,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6951",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":197.0
+  },
+  {
+    "voo_id":848,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5574",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-15 00:00:00.000000",
+    "preco":192.31
+  },
+  {
+    "voo_id":849,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8352",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":338.7
+  },
+  {
+    "voo_id":850,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3927",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":333.09
+  },
+  {
+    "voo_id":851,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1730",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-16 00:00:00.000000",
+    "preco":318.64
+  },
+  {
+    "voo_id":852,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6304",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":225.72
+  },
+  {
+    "voo_id":853,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7225",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":221.14
+  },
+  {
+    "voo_id":854,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7875",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-17 00:00:00.000000",
+    "preco":214.46
+  },
+  {
+    "voo_id":855,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2803",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":298.5
+  },
+  {
+    "voo_id":856,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5737",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":336.73
+  },
+  {
+    "voo_id":857,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2902",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-18 00:00:00.000000",
+    "preco":354.76
+  },
+  {
+    "voo_id":858,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3314",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":277.53
+  },
+  {
+    "voo_id":859,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9088",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-19 00:00:00.000000",
+    "preco":307.58
+  },
+  {
+    "voo_id":860,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8849",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":277.76
+  },
+  {
+    "voo_id":861,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6409",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-20 00:00:00.000000",
+    "preco":289.58
+  },
+  {
+    "voo_id":862,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5481",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-21 00:00:00.000000",
+    "preco":258.34
+  },
+  {
+    "voo_id":863,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9552",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":281.2
+  },
+  {
+    "voo_id":864,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5931",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":323.23
+  },
+  {
+    "voo_id":865,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9539",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-22 00:00:00.000000",
+    "preco":298.65
+  },
+  {
+    "voo_id":866,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7026",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":315.47
+  },
+  {
+    "voo_id":867,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8912",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-23 00:00:00.000000",
+    "preco":321.67
+  },
+  {
+    "voo_id":868,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9265",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":294.14
+  },
+  {
+    "voo_id":869,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6269",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":354.11
+  },
+  {
+    "voo_id":870,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6003",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-24 00:00:00.000000",
+    "preco":311.18
+  },
+  {
+    "voo_id":871,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9041",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":303.74
+  },
+  {
+    "voo_id":872,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6059",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":316.05
+  },
+  {
+    "voo_id":873,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9306",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-25 00:00:00.000000",
+    "preco":329.05
+  },
+  {
+    "voo_id":874,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5252",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":279.13
+  },
+  {
+    "voo_id":847,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6951",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-26 00:00:00.000000",
+    "preco":299.87
+  },
+  {
+    "voo_id":875,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6587",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":302.34
+  },
+  {
+    "voo_id":876,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7231",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":292.12
+  },
+  {
+    "voo_id":877,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9603",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-27 00:00:00.000000",
+    "preco":307.18
+  },
+  {
+    "voo_id":878,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2382",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":217.68
+  },
+  {
+    "voo_id":879,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1706",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":230.04
+  },
+  {
+    "voo_id":880,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3259",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-28 00:00:00.000000",
+    "preco":197.91
+  },
+  {
+    "voo_id":881,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3834",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":265.14
+  },
+  {
+    "voo_id":882,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8504",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":280.59
+  },
+  {
+    "voo_id":883,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3905",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-29 00:00:00.000000",
+    "preco":294.28
+  },
+  {
+    "voo_id":884,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9831",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":303.81
+  },
+  {
+    "voo_id":885,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7516",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":368.44
+  },
+  {
+    "voo_id":886,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8430",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-30 00:00:00.000000",
+    "preco":351.34
+  },
+  {
+    "voo_id":887,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5932",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":333.29
+  },
+  {
+    "voo_id":888,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7297",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":362.64
+  },
+  {
+    "voo_id":889,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3392",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-10-31 00:00:00.000000",
+    "preco":332.5
+  },
+  {
+    "voo_id":890,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2356",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":331.61
+  },
+  {
+    "voo_id":891,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2069",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":334.63
+  },
+  {
+    "voo_id":892,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3010",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-01 00:00:00.000000",
+    "preco":343.11
+  },
+  {
+    "voo_id":893,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9052",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":312.98
+  },
+  {
+    "voo_id":894,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7271",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-02 00:00:00.000000",
+    "preco":307.91
+  },
+  {
+    "voo_id":895,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4069",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":305.77
+  },
+  {
+    "voo_id":896,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4407",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":322.19
+  },
+  {
+    "voo_id":897,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1474",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-03 00:00:00.000000",
+    "preco":314.95
+  },
+  {
+    "voo_id":898,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3289",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":303.74
+  },
+  {
+    "voo_id":899,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1402",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-04 00:00:00.000000",
+    "preco":314.54
+  },
+  {
+    "voo_id":900,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5032",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":311.22
+  },
+  {
+    "voo_id":901,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5995",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-05 00:00:00.000000",
+    "preco":285.6
+  },
+  {
+    "voo_id":902,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7071",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":301.63
+  },
+  {
+    "voo_id":903,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL1312",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":372.78
+  },
+  {
+    "voo_id":904,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3781",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-06 00:00:00.000000",
+    "preco":354.72
+  },
+  {
+    "voo_id":905,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5245",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":349.86
+  },
+  {
+    "voo_id":906,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6833",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":335.8
+  },
+  {
+    "voo_id":907,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5150",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-07 00:00:00.000000",
+    "preco":357.07
+  },
+  {
+    "voo_id":908,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4632",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":316.34
+  },
+  {
+    "voo_id":909,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7234",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":361.17
+  },
+  {
+    "voo_id":910,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1065",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-08 00:00:00.000000",
+    "preco":363.85
+  },
+  {
+    "voo_id":911,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4788",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":305.67
+  },
+  {
+    "voo_id":912,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7070",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-09 00:00:00.000000",
+    "preco":307.16
+  },
+  {
+    "voo_id":913,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8571",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":334.27
+  },
+  {
+    "voo_id":914,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6291",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-10 00:00:00.000000",
+    "preco":307.49
+  },
+  {
+    "voo_id":915,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3422",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":301.64
+  },
+  {
+    "voo_id":916,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6259",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":314.53
+  },
+  {
+    "voo_id":917,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB5826",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-11 00:00:00.000000",
+    "preco":304.53
+  },
+  {
+    "voo_id":918,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6576",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-12 00:00:00.000000",
+    "preco":299.83
+  },
+  {
+    "voo_id":919,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4908",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":322.17
+  },
+  {
+    "voo_id":920,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9967",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":325.26
+  },
+  {
+    "voo_id":921,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4756",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-13 00:00:00.000000",
+    "preco":339.06
+  },
+  {
+    "voo_id":922,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1091",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":307.21
+  },
+  {
+    "voo_id":923,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1611",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-14 00:00:00.000000",
+    "preco":332.74
+  },
+  {
+    "voo_id":924,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1204",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":330.44
+  },
+  {
+    "voo_id":925,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4427",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-15 00:00:00.000000",
+    "preco":374.68
+  },
+  {
+    "voo_id":926,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3503",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":313.68
+  },
+  {
+    "voo_id":927,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4798",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":339.72
+  },
+  {
+    "voo_id":928,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1324",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-16 00:00:00.000000",
+    "preco":331.76
+  },
+  {
+    "voo_id":929,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5751",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":298.07
+  },
+  {
+    "voo_id":930,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9060",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":309.37
+  },
+  {
+    "voo_id":931,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2100",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-17 00:00:00.000000",
+    "preco":328.91
+  },
+  {
+    "voo_id":932,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7100",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":303.24
+  },
+  {
+    "voo_id":933,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5091",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":337.1
+  },
+  {
+    "voo_id":934,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2311",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-18 00:00:00.000000",
+    "preco":288.55
+  },
+  {
+    "voo_id":935,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8774",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":279.6
+  },
+  {
+    "voo_id":936,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5112",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":344.48
+  },
+  {
+    "voo_id":937,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7179",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-19 00:00:00.000000",
+    "preco":330.51
+  },
+  {
+    "voo_id":938,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ8661",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":361.35
+  },
+  {
+    "voo_id":939,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6013",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":372.75
+  },
+  {
+    "voo_id":940,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3594",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-20 00:00:00.000000",
+    "preco":339.22
+  },
+  {
+    "voo_id":941,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6317",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":331.75
+  },
+  {
+    "voo_id":942,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3349",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":358.78
+  },
+  {
+    "voo_id":943,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1111",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-21 00:00:00.000000",
+    "preco":367.11
+  },
+  {
+    "voo_id":944,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4963",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":320.39
+  },
+  {
+    "voo_id":945,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2343",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":354.98
+  },
+  {
+    "voo_id":946,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6951",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-22 00:00:00.000000",
+    "preco":375.07
+  },
+  {
+    "voo_id":947,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1489",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":293.61
+  },
+  {
+    "voo_id":948,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL7882",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":336.84
+  },
+  {
+    "voo_id":949,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7004",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-23 00:00:00.000000",
+    "preco":294.57
+  },
+  {
+    "voo_id":950,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8680",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":347.62
+  },
+  {
+    "voo_id":951,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9414",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-24 00:00:00.000000",
+    "preco":294.3
+  },
+  {
+    "voo_id":952,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5785",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":313.0
+  },
+  {
+    "voo_id":953,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL6804",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-25 00:00:00.000000",
+    "preco":332.99
+  },
+  {
+    "voo_id":954,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6639",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":313.46
+  },
+  {
+    "voo_id":955,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5269",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":316.03
+  },
+  {
+    "voo_id":956,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2128",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-26 00:00:00.000000",
+    "preco":304.68
+  },
+  {
+    "voo_id":957,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9363",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":390.53
+  },
+  {
+    "voo_id":958,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4500",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-27 00:00:00.000000",
+    "preco":348.44
+  },
+  {
+    "voo_id":959,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5199",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":337.36
+  },
+  {
+    "voo_id":960,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8279",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-28 00:00:00.000000",
+    "preco":322.03
+  },
+  {
+    "voo_id":961,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ4336",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":344.39
+  },
+  {
+    "voo_id":962,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL9868",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":347.15
+  },
+  {
+    "voo_id":963,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7129",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-29 00:00:00.000000",
+    "preco":331.61
+  },
+  {
+    "voo_id":964,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5316",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":323.21
+  },
+  {
+    "voo_id":965,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5195",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":353.79
+  },
+  {
+    "voo_id":966,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3304",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-11-30 00:00:00.000000",
+    "preco":311.56
+  },
+  {
+    "voo_id":967,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5175",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":290.84
+  },
+  {
+    "voo_id":968,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8068",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":350.32
+  },
+  {
+    "voo_id":969,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB3691",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-01 00:00:00.000000",
+    "preco":322.86
+  },
+  {
+    "voo_id":970,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ2470",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":299.78
+  },
+  {
+    "voo_id":971,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4043",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":330.95
+  },
+  {
+    "voo_id":972,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7846",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-02 00:00:00.000000",
+    "preco":297.85
+  },
+  {
+    "voo_id":973,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5421",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":323.43
+  },
+  {
+    "voo_id":974,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3342",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":299.21
+  },
+  {
+    "voo_id":975,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB9992",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-03 00:00:00.000000",
+    "preco":327.92
+  },
+  {
+    "voo_id":976,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ3919",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":318.84
+  },
+  {
+    "voo_id":977,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3854",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":338.17
+  },
+  {
+    "voo_id":978,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7018",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-04 00:00:00.000000",
+    "preco":337.47
+  },
+  {
+    "voo_id":979,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1520",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":360.33
+  },
+  {
+    "voo_id":980,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL5135",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-05 00:00:00.000000",
+    "preco":342.79
+  },
+  {
+    "voo_id":981,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ9965",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":239.34
+  },
+  {
+    "voo_id":982,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL4526",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":280.93
+  },
+  {
+    "voo_id":983,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB6815",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-06 00:00:00.000000",
+    "preco":236.62
+  },
+  {
+    "voo_id":984,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ1150",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":288.95
+  },
+  {
+    "voo_id":985,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2390",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":323.75
+  },
+  {
+    "voo_id":986,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB2859",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-07 00:00:00.000000",
+    "preco":332.89
+  },
+  {
+    "voo_id":987,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5656",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":312.11
+  },
+  {
+    "voo_id":988,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL8244",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":343.3
+  },
+  {
+    "voo_id":989,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB7561",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-08 00:00:00.000000",
+    "preco":292.76
+  },
+  {
+    "voo_id":990,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ6377",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":319.03
+  },
+  {
+    "voo_id":991,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3978",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-09 00:00:00.000000",
+    "preco":310.45
+  },
+  {
+    "voo_id":992,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3619",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":309.26
+  },
+  {
+    "voo_id":993,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB4158",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-10 00:00:00.000000",
+    "preco":320.44
+  },
+  {
+    "voo_id":994,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ7159",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":357.3
+  },
+  {
+    "voo_id":995,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1346",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-11 00:00:00.000000",
+    "preco":347.48
+  },
+  {
+    "voo_id":996,
+    "companhia":"VoeJá",
+    "numero_voo":"VJ5605",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":342.81
+  },
+  {
+    "voo_id":997,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL2041",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":382.32
+  },
+  {
+    "voo_id":998,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB1705",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-12 00:00:00.000000",
+    "preco":333.92
+  },
+  {
+    "voo_id":999,
+    "companhia":"CeuLinhas",
+    "numero_voo":"CL3283",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":263.53
+  },
+  {
+    "voo_id":1000,
+    "companhia":"RotaBrasil",
+    "numero_voo":"RB8558",
+    "origem":"SSA",
+    "destino":"GIG",
+    "data":"2026-12-13 00:00:00.000000",
+    "preco":271.7
+  }
+]
