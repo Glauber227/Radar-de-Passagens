@@ -11,3 +11,7 @@ precos-ficticios.csv → radar.ipynb (Python / Pandas) → voos_precos.json → 
 	• voos_precos.json: Arquivo intermediário tratado, pronto para consumo pela interface web.
 	• index.html: Interface leve de consulta para o usuário final.
 	• DECISOES.md: Registro das escolhas técnicas e de arquitetura
+## • Como Executar:
+	1. Rodar o notebook radar.ipynb para processar o CSV e gerar o voos_precos.json.
+	2. Iniciar o servidor local na pasta do projeto (python -m http.server 8000) e abrir http://localhost:8000 (ou hospedar direto no GitHub Pages, já que não há back-end).
+
